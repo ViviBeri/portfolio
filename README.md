@@ -1,32 +1,55 @@
 # Bernard Vivian — Portfolio
 
-A minimal, responsive single-page portfolio for software projects, IT infrastructure and engineering operations.
+**Live portfolio:** https://viviberi.github.io/portfolio/
 
-## Design
+A clean, responsive, single-page portfolio showcasing software projects, IT infrastructure experience and engineering operations.
 
-- Clean light theme with a single blue accent
-- Automatic dark theme based on the visitor's device preference
-- System fonts, generous spacing and a single-column layout
-- No decorative icon sets, background patterns or animations
-- Responsive navigation and semantic HTML
+## Portfolio sections
 
-## Sections
-
-- Introduction and about
-- Skills
-- Selected projects
-- Experience
+- Introduction and professional profile
+- Software development, IT infrastructure and engineering operations skills
+- Selected software and business projects
+- Site operations and technical experience
 - Education
-- Contact
+- Contact links for email, WhatsApp and GitHub
+
+## Featured projects
+
+- [GradeCalc](https://github.com/ViviBeri/gradecalc-app) — Android SGPA and CGPA calculator.
+- [OneClick AI Cover](https://github.com/ViviBeri/OneClick-AI-Cover) — Open-source Windows application for AI singing-cover creation.
+- [LeadFlow](https://github.com/ViviBeri/LeadFlow) — Lead and follow-up management.
+- [WebCraft Pro](https://github.com/ViviBeri/webcraft-pro) — Business website toolkit.
+- [KVB Enterprises](https://viviberi.github.io/tax-business) — Business and compliance services website.
 
 ## Technology
 
-HTML, CSS and vanilla JavaScript. No framework, build step or external runtime dependency is required.
+The portfolio website is built with:
 
-## Deploy
+- HTML5
+- CSS3
+- Vanilla JavaScript
+- GitHub Pages for hosting and GitHub Actions for deployment
 
-The repository includes a GitHub Actions workflow for GitHub Pages. In **Settings → Pages**, select **GitHub Actions** as the build and deployment source.
+Professional development skills also include Rust, Python, Java, JavaScript, React Native, Git and GitHub.
 
-## Content notes
+## Design and accessibility
 
-Employment details, education and project descriptions should be reviewed for accuracy before sharing. Institution names, completion years, certification details and a verified live KVB Enterprises URL have not been added because they were not supplied for verification.
+- Responsive, single-column layout
+- Light and automatic device-based dark themes
+- System fonts and a restrained blue accent
+- Semantic HTML and accessible navigation
+- No framework, build step or external runtime dependency
+
+## Deployment
+
+The site is deployed to GitHub Pages using the repository's GitHub Actions workflow.
+
+- **Live site:** https://viviberi.github.io/portfolio/
+- **Deployment workflow:** [GitHub Actions](https://github.com/ViviBeri/portfolio/actions)
+- **Repository settings:** Settings → Pages → Build and deployment → GitHub Actions
+
+## Contact
+
+- Email: vivi.niit@gmail.com
+- GitHub: https://github.com/ViviBeri
+- WhatsApp: https://wa.me/919003633696
