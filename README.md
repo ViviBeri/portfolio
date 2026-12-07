@@ -1,38 +1,32 @@
 # Bernard Vivian — Portfolio
 
-A clean, responsive, single-page portfolio highlighting technical operations, IT infrastructure, software projects and engineering experience.
+A minimal, responsive single-page portfolio for software projects, IT infrastructure and engineering operations.
 
 ## Design
 
-- Light background, dark text and one blue accent
-- System font stack with generous spacing
-- Single-column content layout
-- Responsive navigation for mobile
-- No decorative animations, icon patterns or external UI dependencies
-- Semantic HTML and accessible navigation
+- Clean light theme with a single blue accent
+- Automatic dark theme based on the visitor's device preference
+- System fonts, generous spacing and a single-column layout
+- No decorative icon sets, background patterns or animations
+- Responsive navigation and semantic HTML
 
 ## Sections
 
-- Introduction
-- About
-- Core skills
+- Introduction and about
+- Skills
 - Selected projects
-- Experience and operations
+- Experience
 - Education
 - Contact
 
-## Run locally
+## Technology
 
-Open `index.html` in a browser. No build step or framework is required.
+HTML, CSS and vanilla JavaScript. No framework, build step or external runtime dependency is required.
 
 ## Deploy
 
-The repository includes a GitHub Actions workflow for GitHub Pages deployment. In **Settings → Pages**, set the build source to **GitHub Actions**.
+The repository includes a GitHub Actions workflow for GitHub Pages. In **Settings → Pages**, select **GitHub Actions** as the build and deployment source.
 
-## Content verification
+## Content notes
 
-Employment dates, employer names, institution names, education completion years, certifications, project screenshots and live demos should be added only after they are confirmed. The current portfolio deliberately avoids inventing those details.
-
-## Technology
-
-HTML, CSS and vanilla JavaScript.
+Employment details, education and project descriptions should be reviewed for accuracy before sharing. Institution names, completion years, certification details and a verified live KVB Enterprises URL have not been added because they were not supplied for verification.
