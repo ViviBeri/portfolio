@@ -21,7 +21,7 @@
   }
 }
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+html { scroll-padding-top: 90px; }
 body { margin: 0; background: var(--background); color: var(--text); font-family: inherit; font-size: 16px; line-height: 1.7; }
 a { color: var(--accent); text-decoration: none; }
 a:hover { color: var(--accent-hover); text-decoration: underline; }
