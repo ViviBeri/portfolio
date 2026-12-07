@@ -1,5 +1,5 @@
 :root {
-  color-scheme: light;
+  color-scheme: light dark;
   --background: #f7f8fa;
   --surface: #ffffff;
   --text: #182230;
@@ -7,7 +7,18 @@
   --line: #e3e7ed;
   --accent: #2457c5;
   --accent-hover: #17449f;
-  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #11151c;
+    --surface: #191f29;
+    --text: #edf1f7;
+    --muted: #aab5c5;
+    --line: #303a49;
+    --accent: #8eb2ff;
+    --accent-hover: #b3cbff;
+  }
 }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 90px; }
@@ -17,7 +28,7 @@ a:hover { color: var(--accent-hover); text-decoration: underline; }
 button { font: inherit; }
 .skip-link { position: absolute; left: -999px; top: 8px; z-index: 10; padding: 8px 12px; background: var(--surface); }
 .skip-link:focus { left: 8px; }
-.site-header { position: sticky; top: 0; z-index: 5; display: flex; align-items: center; justify-content: space-between; min-height: 72px; padding: 0 max(24px, calc((100vw - 900px) / 2)); background: rgba(255,255,255,.96); border-bottom: 1px solid var(--line); }
+.site-header { position: sticky; top: 0; z-index: 5; display: flex; align-items: center; justify-content: space-between; min-height: 72px; padding: 0 max(24px, calc((100vw - 900px) / 2)); background: var(--surface); border-bottom: 1px solid var(--line); }
 .brand { color: var(--text); font-weight: 700; letter-spacing: -.02em; }
 .primary-nav { display: flex; flex-wrap: wrap; gap: 24px; font-size: .92rem; }
 .menu-toggle { display: none; }
@@ -31,7 +42,7 @@ h1 { max-width: 720px; margin-bottom: 22px; font-size: clamp(2.6rem, 7vw, 4.5rem
 .button { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 10px 18px; border: 1px solid var(--accent); border-radius: 6px; font-size: .94rem; font-weight: 650; }
 .button:hover { text-decoration: none; }
 .button-primary { background: var(--accent); color: #fff; }
-.button-primary:hover { background: var(--accent-hover); color: #fff; }
+.button-primary:hover { background: var(--accent-hover); color: var(--background); }
 .button-secondary { background: var(--surface); color: var(--accent); }
 .text-link { font-weight: 600; }
 .section { padding: 54px 0; border-bottom: 1px solid var(--line); }
@@ -47,7 +58,7 @@ h1 { max-width: 720px; margin-bottom: 22px; font-size: clamp(2.6rem, 7vw, 4.5rem
 .project h3, .experience-item h3 { margin-bottom: 6px; font-size: 1.12rem; }
 .project p, .experience-item p { margin-bottom: 10px; }
 .project a { font-size: .92rem; font-weight: 600; }
-.section-note { margin: 18px 0 0; font-size: .85rem; }
+.section-note, .experience-meta { margin: 10px 0 0; font-size: .88rem; }
 .experience-item { padding: 18px 0; border-bottom: 1px solid var(--line); }
 .experience-item:first-of-type { padding-top: 0; }
 .experience-item:last-of-type { border-bottom: 0; }
