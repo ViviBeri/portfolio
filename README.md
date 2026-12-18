@@ -1,48 +1,66 @@
 # Bernard Vivian — Portfolio
 
-**Last automated maintenance:** <!-- DAILY_MAINTENANCE_TIMESTAMP -->2026-12-17 14:11:39 IST<!-- /DAILY_MAINTENANCE_TIMESTAMP -->
-
 **Live portfolio:** https://viviberi.github.io/portfolio/
 
-A dark, editorial-style personal portfolio showcasing software projects, IT infrastructure experience and engineering operations.
+A minimal, dark editorial portfolio showcasing software projects, IT infrastructure experience, and engineering operations. Built with HTML, CSS, and vanilla JavaScript, hosted on GitHub Pages.
 
-## Portfolio sections
+<p align="center">
+  <a href="https://viviberi.github.io/portfolio/">
+    <img src="https://img.shields.io/badge/Live%20Portfolio-Visit%20Site-0B1120?style=for-the-badge&logo=google-chrome" alt="Live Portfolio">
+  </a>
+  <a href="https://github.com/ViviBeri/portfolio">
+    <img src="https://img.shields.io/github/stars/ViviBeri/portfolio?style=for-the-badge" alt="GitHub stars">
+  </a>
+  <a href="https://github.com/ViviBeri/portfolio/commits/main">
+    <img src="https://img.shields.io/github/last-commit/ViviBeri/portfolio/main?style=for-the-badge" alt="Last commit">
+  </a>
+</p>
 
-- Professional introduction and profile
-- Work and technical operations experience
-- Development, IT infrastructure and engineering skills
-- Selected software and business projects
-- Education and contact links
+---
 
-## Featured projects
+## 📑 Portfolio Sections
 
-- [OneClick AI Cover](https://github.com/ViviBeri/OneClick-AI-Cover) — Open-source Windows application for AI singing-cover creation, with Rust in the current development direction.
-- [GradeCalc](https://github.com/ViviBeri/gradecalc-app) — Android SGPA and CGPA calculator.
-- [LeadFlow](https://github.com/ViviBeri/LeadFlow) — Lead and follow-up management.
-- [WebCraft Pro](https://github.com/ViviBeri/webcraft-pro) — Business website toolkit.
-- [KVB Enterprises](https://viviberi.github.io/tax-business) — Business and compliance services website.
+- **Professional introduction** — Software Developer · Technical Operations
+- **Work & technical operations experience** — CPWD / JIPMER, IT Support, KVB Enterprises
+- **Skills** — Languages, frontend, backend, DevOps, IT & infrastructure
+- **Selected projects** — OneClick AI Cover, GradeCalc, LeadFlow, WebCraft Pro, KVB Enterprises
+- **Education** — B.Tech Mechanical Engineering · M.Tech Manufacturing Processing
+- **Contact** — Email, WhatsApp, GitHub, LinkedIn
 
-## Technology
+---
 
-The portfolio site uses semantic HTML, CSS and vanilla JavaScript. It is hosted on GitHub Pages and deployed with GitHub Actions. No framework, build step or external runtime dependency is required.
+## 🚀 Featured Projects
 
-Professional development skills include Rust, Python, JavaScript, Java, React Native, Git and GitHub.
+| Project | Description | Live / Source |
+|---|---|---|
+| **[OneClick AI Cover](https://github.com/ViviBeri/OneClick-AI-Cover)** | Windows app for AI singing-cover creation — vocal separation & voice conversion. | [GitHub](https://github.com/ViviBeri/OneClick-AI-Cover) |
+| **[GradeCalc](https://github.com/ViviBeri/gradecalc-app)** | Android SGPA & CGPA calculator PWA for students. Works offline. | [GitHub](https://github.com/ViviBeri/gradecalc-app) |
+| **[LeadFlow](https://github.com/ViviBeri/LeadFlow)** | Lead discovery & management app — save prospects, track pipelines. | [GitHub](https://github.com/ViviBeri/LeadFlow) |
+| **[WebCraft Pro](https://github.com/ViviBeri/webcraft-pro)** | Framework-agnostic web engineering toolkit for AI agents. | [GitHub](https://github.com/ViviBeri/webcraft-pro) |
+| **[KVB Enterprises](https://viviberi.github.io/tax-business)** | Bilingual tax & compliance services website for Puducherry. | [Live Site](https://viviberi.github.io/tax-business) |
 
-## Design
+---
 
-- Dark, minimal editorial layout inspired by the structure of the reference portfolio
-- Responsive navigation and project cards
-- Keyboard-accessible command palette (Ctrl K / Cmd K)
-- Reduced-motion support and semantic landmarks
+## 🛠 Technology
 
-## Deployment
+**Portfolio site:** Semantic HTML5, CSS3, vanilla JavaScript  
+**Deployment:** GitHub Pages via GitHub Actions  
+**No build step or framework required**
 
-- **Live site:** https://viviberi.github.io/portfolio/
-- **Actions:** https://github.com/ViviBeri/portfolio/actions
-- **Pages settings:** Settings → Pages → Build and deployment → GitHub Actions
+**Professional skills:** Rust · Python · JavaScript · Java · React Native · Git · GitHub · Android · Jetpack Compose · Next.js · FastAPI · PostgreSQL · SQLite · Docker · AWS · Linux
 
-## Contact
+---
 
-- Email: vivi.niit@gmail.com
-- GitHub: https://github.com/ViviBeri
-- WhatsApp: https://wa.me/919003633696
+## 📫 Contact
+
+- **Email:** [vivi.niit@gmail.com](mailto:vivi.niit@gmail.com)
+- **WhatsApp:** [+91 9003633696](https://wa.me/919003633696)
+- **GitHub:** [https://github.com/ViviBeri](https://github.com/ViviBeri)
+- **LinkedIn:** [https://linkedin.com/in/berivivi](https://linkedin.com/in/berivivi)
+- **Portfolio:** [https://viviberi.github.io/portfolio/](https://viviberi.github.io/portfolio/)
+
+---
+
+<p align="center">
+  Built with purpose · Keep making it better
+</p>
